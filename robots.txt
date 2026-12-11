@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pmj1198.github.io/kcri/sitemap.xml
